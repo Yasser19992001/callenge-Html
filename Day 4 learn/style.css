@@ -1,0 +1,28 @@
+.conteiner{
+
+}
+.navbar{
+display: flex;
+justify-content: space-between;
+background-color:black;
+}
+.Logo{
+
+}
+.logo span{
+    color: white;
+    font-size: 32px;
+    font-weight: 800;
+
+}
+.navbar ul li{
+display: flex;
+list-style: none;
+
+}
+
+
+.navbar ul a{
+
+}
+
